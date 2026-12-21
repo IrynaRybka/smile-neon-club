@@ -8,6 +8,7 @@ import { Menu, X } from "lucide-react";
 
 const navItems = [
   { href: "/", label: "Головна" },
+  { href: "/vr-games", label: "VR Ігри" },
   { href: "/prices", label: "Послуги та ціни" },
   { href: "/services", label: "Поширені запитання" },   
   { href: "/contacts", label: "Контакти" },
