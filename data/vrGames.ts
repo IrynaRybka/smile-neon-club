@@ -4,6 +4,7 @@ export type Category =
   | "all"
   | "1p"
   | "2p"
+  | "popular"
   | "arcade"
   | "sport-music"
   | "action";
@@ -22,6 +23,7 @@ export const filterTabs: { id: Category; label: string }[] = [
   { id: "all", label: "Переглянути всі" },
   { id: "1p", label: "1 гравець" },
   { id: "2p", label: "Мультиплеєр" },
+  { id: "popular", label: "Популярні" },
   { id: "arcade", label: "Аркади" },
   { id: "sport-music", label: "Спортивні-Музичні" },
   { id: "action", label: "Екшн" },
@@ -36,7 +38,7 @@ export const vrGames: VrGame[] = [
       "Це динамічний багатокористувацький шутер 8 на 8. Дуже соціальний, спілкуйтеся з обома командами будь-де на карті. Грайте онлайн з друзями або офлайн проти ботів. Заходьте на сервер і грайте одразу з іншими.",
     image: "/gallery/vr_games/Aim_XR.jpg",
     age: "12+",
-    categories: ["1p", "2p", "action"],
+    categories: ["1p", "2p", "action", "popular"],
   },
   {
     id: 3,
@@ -66,7 +68,7 @@ export const vrGames: VrGame[] = [
       "Пригодницька VR-гра з кумедними персонажами, дослідженням локацій, міні-іграми та веселою взаємодією.",
     image: "/gallery/vr_games/Animal_Company.jpg",
     age: "12+",
-    categories: ["1p", "2p", "arcade"],
+    categories: ["1p", "2p", "arcade", "popular"],
   },
   {
     id: 6,
@@ -96,7 +98,7 @@ export const vrGames: VrGame[] = [
       "Легендарні пригоди асасинів у віртуальній реальності: паркур по дахах, прихований рух, акробатика та динамічні бої.  Ви станете асасином, обираючи, як виконувати свої місії, крадучись, перетинаючи та пробиваючись крізь відкриті карти в незабутній історії.",
     image: "/gallery/vr_games/Assasins_Creed_Nexus_VR.jpg",
     age: "18+",
-    categories: ["1p", "action"],
+    categories: ["1p", "action", "popular"],
   },
   {
     id: 9,
@@ -106,7 +108,7 @@ export const vrGames: VrGame[] = [
       "Спокійна та барвиста VR-риболовля на сонячному острові з різними видами риб і легкими завданнями.",
     image: "/gallery/vr_games/Bait.jpg",
     age: "Для всіх вікових груп",
-    categories: ["1p", "arcade"],
+    categories: ["1p", "arcade", "popular"],
   },
   {
     id: 10,
@@ -196,7 +198,7 @@ export const vrGames: VrGame[] = [
       "Захопливі віртуальні американські гірки з крутими віражами, падіннями та яскравими світами. Ідеальне поєднання двох дивовижних всесвітів! Американські гірки та змагання зі стрільби по мішенях! Збери друзів, щоб покататися разом.",
     image: "/gallery/vr_games/EpicRollerCoaster.jpg",
     age: "12+",
-    categories: ["1p", "2p", "arcade"],
+    categories: ["1p", "2p", "arcade", "popular"],
   },
   {
     id: 19,
@@ -206,7 +208,7 @@ export const vrGames: VrGame[] = [
       "Махайте руками, як птах, щоб пролетіти по небу. Гонки разом у захопливих умовах, використовуючи руки як крила",
     image: "/gallery/vr_games/ExerGale.jpg",
     age: "Для всіх вікових груп",
-    categories: ["1p", "sport-music"],
+    categories: ["1p", "sport-music", "arcade", "popular"],
   },
   {
     id: 20,
@@ -236,7 +238,7 @@ export const vrGames: VrGame[] = [
       "Теніс у віртуальній реальності з реалістичними подачами, ударами та азартом корту.",
     image: "/gallery/vr_games/FirstPersonTennis.jpg",
     age: "Для всіх вікових груп",
-    categories: ["1p", "2p", "sport-music"],
+    categories: ["1p", "2p", "sport-music", "popular"],
   },
   {
     id: 23,
@@ -256,7 +258,7 @@ export const vrGames: VrGame[] = [
       "Напружений хорор-набір міні-ігор у знайомому всесвіті з аніматроніками-вбивцями, де головне — уважність і холодна голова. Переживіть жахливі зустрічі в колекції нових та класичних ігор FIVE NIGHTS AT FREDDY'S",
     image: "/gallery/vr_games/FNAF.jpg",
     age: "12+",
-    categories: ["1p", "action"],
+    categories: ["1p", "action", "popular"],
   },
   {
     id: 25,
@@ -271,132 +273,132 @@ export const vrGames: VrGame[] = [
   {
     id: 26,
     title: "Gorilla Tag",
-    meta: "1 або 2 гравці • Дитячі-Аркади",
+    meta: "1 гравець або мультиплеєр • Платформер • Екшн",
     description:
-      "Суперрухлива гра у «квача» від першої особи, де пересуваєтеся руками, стрибаєте та лазите по локаціях.",
-    image: "/gallery/vr_games/noimage.jpg",
-    age: "12+",
-    categories: ["1p", "2p", "arcade"],
+      "Суперрухлива гра у «квача» від першої особи. Бігайте, лазіть та стрибайте разом з іншими горилами, використовуючи лише рухи ваших рук і передпліч.",
+    image: "/gallery/vr_games/GorillaTag.jpg",
+    age: "7+",
+    categories: ["1p", "2p", "arcade", "popular"],
   },
   {
     id: 27,
-    title: "Grapple_VR",
-    meta: "1 гравець • Екшн-Шутери",
+    title: "Grapple VR",
+    meta: "1 гравець або мультиплеєр • Шутер • Екшн",
     description:
-      "Швидке переміщення за допомогою гака та динамічний екшн у віртуальному просторі.",
-    image: "/gallery/vr_games/noimage.jpg",
-    age: "12+",
-    categories: ["1p", "action"],
+      "Швидке переміщення за допомогою гака. Стріляй. Отримуй очки. Опануйте вертикальний бій. Насолоджуйтесь повною свободою руху в 3D, бігаючи, стрибаючи по стінах, лазячи та використовуючи свій гак для захоплення у привабливому стилізованому світі. ",
+    image: "/gallery/vr_games/GrappleTournament.jpg",
+    age: "7+",
+    categories: ["1p", "2p", "action"],
   },
   {
     id: 28,
     title: "Gravity Sketch",
-    meta: "1 гравець • Дитячі-Аркади",
+    meta: "1 гравець • Креативність",
     description:
-      "Інструмент для об'ємного 3D-малювання та моделювання прямо в повітрі навколо себе.",
-    image: "/gallery/vr_games/noimage.jpg",
-    age: "12+",
+      "Інструмент для об'ємного 3D-малювання та моделювання прямо в повітрі навколо себе. Створюйте те, що думаєте, у 3D, та занурюйтесь у свої ідеї з головою. Експорт дизайнів, готових для використання в таких програмах як Blender.",
+    image: "/gallery/vr_games/GravitySketch.jpg",
+    age: "Для всіх вікових груп",
     categories: ["1p", "arcade"],
   },
   {
     id: 29,
     title: "Grid Legends",
-    meta: "1 або 2 гравці • Спортивні-Музичні",
+    meta: "1 гравець • Спорт",
     description:
       "Швидкісні автоперегони з драйвовою динамікою, боротьбою на трасі та відчуттям швидкості.",
-    image: "/gallery/vr_games/noimage.jpg",
-    age: "12+",
+    image: "/gallery/vr_games/GridLegends.jpg",
+    age: "Для всіх вікових груп",
     categories: ["1p", "2p", "sport-music"],
   },
   {
     id: 30,
     title: "Grill on Wheels",
-    meta: "1 або 2 гравці • Дитячі-Аркади",
+    meta: "1 гравець • Симулятор",
     description:
-      "Веселий кулінарний екшн на колесах, де треба швидко готувати страви та встигати за замовленнями.",
-    image: "/gallery/vr_games/noimage.jpg",
-    age: "12+",
+      "Веселий кулінарний екшн на колесах, де треба швидко готувати страви та встигати за замовленнями. На вас чекають палаюча їжа, вогнедишні клієнти та вибухові інструменти! Чи впораєтесь ви зі спекою?",
+    image: "/gallery/vr_games/GrillOnWheels.jpg",
+    age: "Для всіх вікових груп",
     categories: ["1p", "2p", "arcade"],
   },
   {
     id: 31,
     title: "Gun Raiders",
-    meta: "1 або 2 гравці • Екшн-Шутери",
+    meta: "1 гравець або мультиплеєр • Шутер • Екшн",
     description:
       "Динамічний багатокористувацький шутер з активним рухом, різною зброєю та швидкими раундами.",
-    image: "/gallery/vr_games/noimage.jpg",
+    image: "/gallery/vr_games/GunRaiders.jpg",
     age: "12+",
     categories: ["1p", "2p", "action"],
   },
   {
     id: 32,
     title: "Hamster Simulator",
-    meta: "1 гравець • Дитячі-Аркади",
+    meta: "1 гравець • Симулятор",
     description:
       "Милий та кумедний симулятор життя хом'ячка з біговим колесом, ласощами та веселими міні-активностями.",
-    image: "/gallery/vr_games/noimage.jpg",
-    age: "12+",
-    categories: ["1p", "arcade"],
+    image: "/gallery/vr_games/IamHamster.jpg",
+    age: "Для всіх вікових груп",
+    categories: ["1p", "arcade", "popular"],
   },
   {
     id: 33,
     title: "Hyper Bullet",
-    meta: "1 гравець • Екшн-Шутери",
+    meta: "1 гравець •  Шутер • Аркада • Екшн • Стратегія",
     description:
       "Швидкий аркадний шутер з ефектними пострілами, мішенями та динамічним темпом.",
-    image: "/gallery/vr_games/noimage.jpg",
-    age: "12+",
-    categories: ["1p", "action"],
+    image: "/gallery/vr_games/HyperBullet.jpg",
+    age: "7+",
+    categories: ["1p", "action", "popular"],
   },
   {
     id: 34,
     title: "Hyper Dash",
-    meta: "1 або 2 гравці • Екшн-Шутери",
+    meta: "1 гравець або мультиплеєр • Шутер • Екшен • Стратегія • Спілкування",
     description:
       "Швидкісний командний VR-шутер із миттєвими ривками, рейками для руху та командними режимами.",
-    image: "/gallery/vr_games/noimage.jpg",
+    image: "/gallery/vr_games/HyperDash.jpg",
     age: "12+",
     categories: ["1p", "2p", "action"],
   },
   {
     id: 35,
     title: "Hyper Hyper Hook",
-    meta: "1 гравець • Дитячі-Аркади",
+    meta: "1 гравець • Экшен • Создание миров",
     description:
       "Енергійна аркада з польотами та маневрами на гаку, де важлива точність і темп.",
-    image: "/gallery/vr_games/noimage.jpg",
-    age: "12+",
+    image: "/gallery/vr_games/HyperHyperHook.jpg",
+    age: "Для всіх вікових груп",
     categories: ["1p", "arcade"],
   },
   {
     id: 36,
     title: "I Am Cat",
-    meta: "1 гравець • Дитячі-Аркади",
+    meta: "1 гравець або мультиплеєр • Симулятор • Пісочниця",
     description:
       "Кумедний симулятор кота у VR: стрибайте по меблях, досліджуйте кімнату та влаштовуйте пустощі.",
-    image: "/gallery/vr_games/noimage.jpg",
+    image: "/gallery/vr_games/IamCat.jpg",
     age: "12+", 
-    categories: ["1p", "arcade"],
+    categories: ["1p", "2p", "arcade", "popular"],
   },
   {
     id: 37,
     title: "I Am Monkey",
-    meta: "1 або 2 гравці • Дитячі-Аркади",
+    meta: "1 гравець • Симулятор",
     description:
-      "Активна аркада з мавпочками, лазінням та веселою рухливою грою для дітей і підлітків.",
-    image: "/gallery/vr_games/noimage.jpg",
+      "Простір зоопарку перетворюється на інтерактивний майданчик. Банани, камери та випадкові предмети можна хапати, їсти або кидати. Грані, підлога та кожен подарунок від відвідувачів повністю інтерактивні.",
+    image: "/gallery/vr_games/IamMonkey.jpg",
     age: "12+",
-    categories: ["1p", "2p", "arcade"],
+    categories: ["1p", "arcade"],
   },
   {
     id: 38,
     title: "I Am Security",
-    meta: "1 гравець • Дитячі-Аркади",
+    meta: "1 гравець • Симулятор",
     description:
       "Інтерактивний симулятор охоронця з контролем проходу, перевіркою відвідувачів і кумедними ситуаціями.",
-    image: "/gallery/vr_games/noimage.jpg",
+    image: "/gallery/vr_games/IamSecurity.jpg",
     age: "12+",
-    categories: ["1p", "arcade"],
+    categories: ["1p", "arcade", "popular"],
   },
   {
     id: 39,
